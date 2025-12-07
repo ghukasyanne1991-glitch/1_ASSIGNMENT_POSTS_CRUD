@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <%- include('includes/header', { title }); -%>
+</head>
+<body>
+
+<% if (user) { %>
+    <h2><b>ID:</b> <%= user.id %></h2>
+    <h2><b>Username:</b> <%= user.username %></h2>
+    <h2><b>Email:</b> <%= user.email %></h2>
+    <h2><b>Address:</b> <%= user.address ? JSON.stringify(user.address) : '-' %></h2>
+<% } else { %>
+    <h2>User not found</h2>
+<% } %>
+</body>
+</html>
